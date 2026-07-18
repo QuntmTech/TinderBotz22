@@ -1,4 +1,14 @@
 # Tinderbotz
+
+> [!NOTE]
+> **This repository now hosts [MatchPilot AI](matchpilot/) — a clean-room dating
+> _assistant_ SaaS** (manual input only: no login, no swiping, no scraping, no
+> automation). The original TinderBotz automation code below is retained
+> **only as a historical reference artifact** and is not used by MatchPilot.
+> See [`docs/source-repo-audit.md`](docs/source-repo-audit.md) for what was
+> carried forward (the data model) and what was intentionally left behind
+> (everything that touches a dating platform).
+
 **Consider giving a ⭐ if you like the project!**
 ## Project
 <!-- PROJECT LOGO -->
